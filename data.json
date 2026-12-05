@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 21:50 UTC",
+  "updated_utc": "2026-12-05 03:23 UTC",
   "countries": {
     "Pakistan": {
       "name": "Pakistan",
@@ -8,14 +8,14 @@
       "petrol": {
         "local": 313.0,
         "usd": null,
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       },
       "diesel": {
         "local": 341.0,
         "usd": null,
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       }
@@ -79,10 +79,10 @@
     }
   },
   "rates": {
-    "PKR": 276.32362,
-    "INR": 93.087307,
-    "BDT": 124.823133,
-    "AFN": 66.542876
+    "PKR": 276.103197,
+    "INR": 93.068061,
+    "BDT": 124.680525,
+    "AFN": 66.901723
   },
   "had_failures": false
 }
