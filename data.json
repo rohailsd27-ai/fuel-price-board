@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-08 07:26 UTC",
+  "updated_utc": "2026-12-09 00:33 UTC",
   "countries": {
     "Pakistan": {
       "name": "Pakistan",
       "flag": "\ud83c\uddf5\ud83c\uddf0",
       "currency": "PKR",
       "petrol": {
-        "local": 313.0,
+        "local": 315.0,
         "usd": null,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       },
       "diesel": {
-        "local": 341.0,
+        "local": 337.0,
         "usd": null,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       }
@@ -29,14 +29,14 @@
         "usd": 1.18,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/India/",
-        "stale": false
+        "stale": true
       },
       "diesel": {
         "local": 98.1,
         "usd": 1.06,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/India/",
-        "stale": false
+        "stale": true
       }
     },
     "Bangladesh": {
@@ -48,14 +48,14 @@
         "usd": 1.314,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/Bangladesh/",
-        "stale": false
+        "stale": true
       },
       "diesel": {
         "local": 135.0,
         "usd": 1.075,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/Bangladesh/",
-        "stale": false
+        "stale": true
       }
     },
     "Afghanistan": {
@@ -67,22 +67,22 @@
         "usd": 1.194,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/Afghanistan/",
-        "stale": false
+        "stale": true
       },
       "diesel": {
         "local": 85.0,
         "usd": 1.318,
         "date": "2026-11-30",
         "source": "https://www.globalpetrolprices.com/Afghanistan/",
-        "stale": false
+        "stale": true
       }
     }
   },
   "rates": {
-    "PKR": 276.168287,
-    "INR": 92.816764,
-    "BDT": 124.936455,
-    "AFN": 65.957589
+    "PKR": 276.555355,
+    "INR": 92.673983,
+    "BDT": 124.720532,
+    "AFN": 66.585979
   },
   "had_failures": false
 }
