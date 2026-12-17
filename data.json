@@ -1,19 +1,19 @@
 {
-  "updated_utc": "2026-12-17 12:33 UTC",
+  "updated_utc": "2026-12-17 18:51 UTC",
   "countries": {
     "Pakistan": {
       "name": "Pakistan",
       "flag": "\ud83c\uddf5\ud83c\uddf0",
       "currency": "PKR",
       "petrol": {
-        "local": 306.0,
+        "local": 301.0,
         "usd": null,
         "date": "2026-12-17",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       },
       "diesel": {
-        "local": 315.0,
+        "local": 314.0,
         "usd": null,
         "date": "2026-12-17",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
