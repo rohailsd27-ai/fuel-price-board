@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-29 14:40 UTC",
+  "updated_utc": "2026-12-30 02:29 UTC",
   "countries": {
     "Pakistan": {
       "name": "Pakistan",
       "flag": "\ud83c\uddf5\ud83c\uddf0",
       "currency": "PKR",
       "petrol": {
-        "local": 305.0,
+        "local": 306.0,
         "usd": null,
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       },
       "diesel": {
-        "local": 314.0,
+        "local": 315.0,
         "usd": null,
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
         "stale": false
       }
@@ -26,15 +26,15 @@
       "currency": "INR",
       "petrol": {
         "local": 108.65,
-        "usd": 1.171,
-        "date": "2026-12-21",
+        "usd": 1.161,
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/India/",
         "stale": false
       },
       "diesel": {
         "local": 98.1,
-        "usd": 1.058,
-        "date": "2026-12-21",
+        "usd": 1.048,
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/India/",
         "stale": false
       }
@@ -45,15 +45,15 @@
       "currency": "BDT",
       "petrol": {
         "local": 165.0,
-        "usd": 1.32,
-        "date": "2026-12-21",
+        "usd": 1.319,
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/Bangladesh/",
         "stale": false
       },
       "diesel": {
         "local": 135.0,
-        "usd": 1.08,
-        "date": "2026-12-21",
+        "usd": 1.079,
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/Bangladesh/",
         "stale": false
       }
@@ -65,24 +65,24 @@
       "petrol": {
         "local": 81.0,
         "usd": 1.219,
-        "date": "2026-12-21",
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/Afghanistan/",
         "stale": false
       },
       "diesel": {
         "local": 71.0,
         "usd": 1.068,
-        "date": "2026-12-21",
+        "date": "2026-12-28",
         "source": "https://www.globalpetrolprices.com/Afghanistan/",
         "stale": false
       }
     }
   },
   "rates": {
-    "PKR": 276.676918,
-    "INR": 93.525357,
-    "BDT": 125.409098,
-    "AFN": 66.83782
+    "PKR": 276.48071,
+    "INR": 93.630979,
+    "BDT": 125.265392,
+    "AFN": 66.870666
   },
   "had_failures": false
 }
