@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 13:48 UTC",
+  "updated_utc": "2026-12-30 20:35 UTC",
   "countries": {
     "Pakistan": {
       "name": "Pakistan",
@@ -13,7 +13,7 @@
         "stale": false
       },
       "diesel": {
-        "local": 315.0,
+        "local": 313.0,
         "usd": null,
         "date": "2026-12-30",
         "source": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
